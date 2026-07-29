@@ -1,4 +1,4 @@
-# ⚖️ Legal AI Bolivia
+# Legal AI Bolivia
 
 <p align="center">
 
