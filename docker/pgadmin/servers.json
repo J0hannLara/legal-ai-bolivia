@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Legal AI Bolivia - PostgreSQL",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "legal_ai",
+      "Username": "postgres",
+      "PassFile": "/pgadmin4/passfile",
+      "SSLMode": "prefer"
+    }
+  }
+}
